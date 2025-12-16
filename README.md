@@ -1,3 +1,14 @@
+# Welcome !!
+
+Please try to fix the following labs... You have 30 minutes to do so.
+
+At the end, please:
+
+- create a new branch with your first name
+- push it to master
+
+Best of luck!
+
 ## Lab 1
 
 Lab 1 has some tests that are failing. Please fix them.
