@@ -1,0 +1,26 @@
+## Lab 1
+
+Lab 1 has some tests that are failing. Please fix them.
+If you feel that it takes too much time, continue with the other labs.
+
+## Lab 2
+
+### User Story
+
+A Vampire can go hunting between midnight and 6 am
+
+### Bug
+
+Please fix bug: Vampire can go hunting on midnight
+
+- EXPECTED: Can go hunting
+- ACTUAL: Cannot go hunting
+
+## Lab 3
+
+### User Story
+
+- Add a new type of movie (Adult)
+- Price is € 5 per day
+
+But... is it easy to add? What about the boyscout rule?
