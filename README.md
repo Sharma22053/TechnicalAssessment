@@ -7,6 +7,11 @@ Please try to fix the following labs... You have 30 minutes to do so.
 Before you begin, please create a new branch with your first name
 At the end, commit all changes and push to origin.
 
+To type {} on the external keyboard, use:
+
+- ALT + ( for { and
+- ALT + ) for }
+
 Best of luck!
 
 ## Lab 1
