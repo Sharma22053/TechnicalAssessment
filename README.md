@@ -2,10 +2,10 @@
 
 Please try to fix the following labs... You have 30 minutes to do so.
 
-At the end, please:
+## Preparation
 
-- create a new branch with your first name
-- push it to master
+Before you begin, please create a new branch with your first name
+At the end, commit all changes and push to origin.
 
 Best of luck!
 
