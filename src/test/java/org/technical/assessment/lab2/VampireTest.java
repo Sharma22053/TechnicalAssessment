@@ -21,4 +21,21 @@ public class VampireTest {
         boolean canHunt = vampire.canHunt(LocalDateTime.of(2025, 12, 6, 13, 0));
         assertThat(canHunt).isFalse();
     }
+
+    @Test
+    public void vampireCanHuntAtMidnight() {
+        Vampire vampire = new Vampire();
+        boolean canHunt = vampire.canHunt(LocalDateTime.of(2025, 12, 6, 0, 0));
+        assertThat(canHunt).isTrue();
+    }
+
+
+    @Test
+    public void vampireCannotHuntAtSixAmBoundary() {
+        Vampire vampire = new Vampire();
+        boolean canHunt = vampire.canHunt(LocalDateTime.of(2025, 12, 6, 6, 0));
+        assertThat(canHunt).isFalse();
+    }
+
+
 }

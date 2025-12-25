@@ -18,8 +18,8 @@ public class CustomerTest {
         var rental1 = new Rental(movie1, 3); // 3 day rental
         customer2.addRental(rental1);
         var expected = "Rental Record for Sallie\n" +
-                "\tGone with the Wind\t3,50\n" +
-                "Amount owed is 3,50\n" +
+                "\tGone with the Wind\t3.50\n" +
+                "Amount owed is 3.50\n" +
                 "You earned 1 frequent renter points";
         var statement3 = customer2.statement();
         Assertions.assertEquals(expected, statement3);
@@ -32,8 +32,8 @@ public class CustomerTest {
         var rental1 = new Rental(movie1, 3); // 3 day rental
         customer2.addRental(rental1);
         var expected = "Rental Record for Sallie\n" +
-                "\tStar Wars\t9,00\n" +
-                "Amount owed is 9,00\n" +
+                "\tStar Wars\t9.00\n" +
+                "Amount owed is 9.00\n" +
                 "You earned 2 frequent renter points";
         var statement = customer2.statement();
         Assertions.assertEquals(expected, statement);
@@ -46,8 +46,8 @@ public class CustomerTest {
         var rental1 = new Rental(movie1, 3); // 3 day rental
         customer2.addRental(rental1);
         var expected = "Rental Record for Sallie\n" +
-                "\tMadagascar\t1,50\n" +
-                "Amount owed is 1,50\n" +
+                "\tMadagascar\t1.50\n" +
+                "Amount owed is 1.50\n" +
                 "You earned 1 frequent renter points";
         var statement = customer2.statement();
         Assertions.assertEquals(expected, statement);
@@ -66,12 +66,26 @@ public class CustomerTest {
         customer1.addRental(rental2);
         customer1.addRental(rental3);
         var expected = "Rental Record for David\n" +
-                "\tMadagascar\t6,00\n" +
-                "\tStar Wars\t6,00\n" +
-                "\tGone with the Wind\t11,00\n" +
-                "Amount owed is 23,00\n" +
+                "\tMadagascar\t6.00\n" +
+                "\tStar Wars\t6.00\n" +
+                "\tGone with the Wind\t11.00\n" +
+                "Amount owed is 23.00\n" +
                 "You earned 4 frequent renter points";
         var statement = customer1.statement();
         Assertions.assertEquals(expected, statement);
+    }
+
+    @Test
+    public void AdultMovie_ReturnsCorrectStatement(){
+        var customer = new Customer("Chirag");
+        var movie = new Movie("Lolita",Movie.ADULT);
+        var rental = new Rental(movie, 2);
+        customer.addRental(rental);
+        var expected = "Rental Record for Chirag\n" +
+                "\tLolita\t10.00\n"+
+                "Amount owed is 10.00\n"+
+                "You earned 1 frequent renter points";
+        var statement = customer.statement();
+        Assertions.assertEquals(expected,statement);
     }
 }

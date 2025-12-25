@@ -54,6 +54,12 @@ public class Customer {
 
                     break;
                 }
+
+                case Movie.ADULT: {
+                    thisAmount += each.getDaysRented() * 5.0;
+                    break;
+                }
+
             }
 
             // add frequent renter points
